@@ -1,0 +1,18 @@
+*.sketch
+*.fig
+*.xd
+
+# Avoid your project being littered with annoying .DS_Store files!
+.DS_Store
+.prettierignore
+
+# Remove node_modules package
+node_modules
+
+# Remove the AI Agents file
+AGENTS.md
+CLAUDE.md
+
+# Remove the npm json packages
+package.json
+package-lock.json
