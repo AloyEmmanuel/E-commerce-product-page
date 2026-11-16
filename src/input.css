@@ -1,2 +1,15 @@
 @import 'tailwindcss';
 
+@theme {
+    --color-primary-color: #fff;
+    --color-text-color: #b7b9be;
+    --color-add-cart-button: #fb7b1b;
+}
+
+.btn {
+    @apply rounded-xl border-none p-4 hover:opacity-1;
+}
+
+.card {
+    @apply rounded-xl p-4 border-none
+}

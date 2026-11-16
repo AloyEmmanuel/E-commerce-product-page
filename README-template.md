@@ -58,13 +58,13 @@ Then crop/optimize/edit your image however you like, add it to your project, and
 - Flexbox
 - CSS Grid
 - Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
-
-**Note: These are just examples. Delete this note and replace the list above with your own choices**
+- Tailwind CSS
 
 ### What I learned
+
+## Struggling on the nav styling
+
+I struggled with styling and add functionality to the nav menu. Based on this is my first time using tailwind css in a project, also still learning and practicing JS. I got on how to handle the nav menu on mobile, because i initially wanted both should have different responsibilities. JS should handle the functionality, while Tailwind handles the styles and layout. 
 
 Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
 

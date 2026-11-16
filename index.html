@@ -16,28 +16,44 @@
   </head>
   <body>
     <!-- Header -->
-    <header>
+    <header class="flex gap-2 p-4 justify-between items-center">
       <!-- Logo container -->
-      <div>
-        <img src="./images/logo.svg" alt="" />
+      <div class="flex items-center gap-4">
+        <button id="menu-open" class="cursor-pointer">
+          <img src="./images/icon-menu.svg" alt="hamburger-menu" />
+        </button>
+
+        <img src="./images/logo.svg" alt="product-logo" />
       </div>
 
       <!-- Nav links -->
-      <ul>
-        <li><a href="/">Collections</a></li>
-        <li><a href="/">Men</a></li>
-        <li><a href="/">Women</a></li>
-        <li><a href="/">About</a></li>
-        <li><a href="/">Contact</a></li>
-      </ul>
+      <nav
+        id="nav-menu"
+        class="hidden p-4 w-[90%] h-[50%] transition delay-200 ease-out translate-x-20 bg-[#f7f7f7] z-5 text-blue-500 rounded-xl relative lg:flex flex-row transl"
+      >
+        <button
+          id="menu-close"
+          class="cursor-pointer absolute top-8 right-8 lg:hidden"
+        >
+          <img src="./images/icon-close.svg" alt="close-menu" />
+        </button>
+
+        <ul class="flex flex-col gap-2 lg:flex-row">
+          <li><a href="/">Collections</a></li>
+          <li><a href="/">Men</a></li>
+          <li><a href="/">Women</a></li>
+          <li><a href="/">About</a></li>
+        </ul>
+      </nav>
 
       <!-- Cart icon and profile -->
-      <div>
-        <button>
+      <div class="flex gap-5">
+        <!-- Cart button -->
+        <button class="p-2 rounded-sm cursor-pointer hover:bg-[#aaa]/40">
           <img src="./images/icon-cart.svg" alt="cart icon" />
         </button>
 
-        <div>
+        <div class="w-7 h-7">
           <img src="./images/image-avatar.png" alt="user profile" />
         </div>
       </div>
@@ -46,9 +62,9 @@
     <!-- Main Section -->
     <main>
       <!-- Product images and Name -->
-      <section>
+      <section class="">
         <!-- Product images -->
-        <div>
+        <section>
           <!-- Main product image -->
           <div>
             <img src="./images/image-product-1.jpg" alt="product 1" />
@@ -56,33 +72,35 @@
 
           <!-- product thumbnails -->
           <div>
-            <img
-              src="./images/image-product-1-thumbnail.jpg"
-              alt="product 1 thumbnail"
-            />
-          </div>
+            <div>
+              <img
+                src="./images/image-product-1-thumbnail.jpg"
+                alt="product 1 thumbnail"
+              />
+            </div>
 
-          <div>
-            <img
-              src="./images/image-product-2-thumbnail.jpg"
-              alt="product 2 thumbnail"
-            />
-          </div>
+            <div>
+              <img
+                src="./images/image-product-2-thumbnail.jpg"
+                alt="product 2 thumbnail"
+              />
+            </div>
 
-          <div>
-            <img
-              src="./images/image-product-3-thumbnail.jpg"
-              alt="product 3 thumbnail"
-            />
-          </div>
+            <div>
+              <img
+                src="./images/image-product-3-thumbnail.jpg"
+                alt="product 3 thumbnail"
+              />
+            </div>
 
-          <div>
-            <img
-              src="./images/image-product-4-thumbnail.jpg"
-              alt="product 4 thumbnail"
-            />
+            <div>
+              <img
+                src="./images/image-product-4-thumbnail.jpg"
+                alt="product 4 thumbnail"
+              />
+            </div>
           </div>
-        </div>
+        </section>
 
         <!-- Product name and description -->
         <section>
@@ -140,5 +158,7 @@
       >. Coded by
       <a class="text-[hsl(228, 45%, 44%)]" href="#">Aloy Emmanuel</a>.
     </footer>
+
+    <script src="script.js"></script>
   </body>
 </html>
